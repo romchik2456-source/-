@@ -2,8 +2,10 @@
 
 ## Навигация
 
+### Репозитории и проекты
 - [Репозиторий преподователя](https://gitflic.ru/project/rurewa/mfua)
 
+### Теория и конспекты
 - [Основы редактирования текста](/text.md)
 
 - [Markdown](/Markdown.md)
@@ -16,4 +18,6 @@
 
 - [git.md](https://github.com/romchik2456-source/-/blob/main/git.md)
 
-  [Docker](/Docker.md)
+- [Docker](/Docker.md)
+
+### Практика
