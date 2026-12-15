@@ -4,7 +4,7 @@
 
 - Получить версию установленного у вас Docker
 
-![docker version]!(<labworks/Docker/images/1Ngnix/img/docker.png.png>)
+! [docker version](<labworks/Docker/images/1Ngnix/img/docker.png.png>)
 
 ## 2. Подготовка Docker (чтобы начать работать с "чистого листа")
 
